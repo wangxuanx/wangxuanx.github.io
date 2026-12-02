@@ -62,7 +62,7 @@ Siqi Wang, **Xuan Wang**, Bo Cheng, Shihao Zhao, Zijing Zhang, Angang Zhang, Yuh
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE VR 2027 在投</div><img src='images/IEEEVR2027.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE VR 2027</div><img src='images/IEEEVR2027.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Eye-tracking Assisted Early Screening of Mild Cognitive Impairment Risk in Virtual Reality]()
